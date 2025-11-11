@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Transformation - Before & After</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .comparison-section {
+            padding: 60px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .comparison-title {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .before-after {
+            display: flex;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        .before-box, .after-box {
+            flex: 1;
+            padding: 20px;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        .before-box h5, .after-box h5 {
+            text-align: center;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #ccc;
+            margin-bottom: 20px;
+        }
+        .after-box h5 {
+            border-bottom-color: #667eea;
+            color: #667eea;
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        .feature-list .before-feature {
+            color: #999;
+        }
+        .feature-list .after-feature {
+            color: #667eea;
+            font-weight: 600;
+        }
+        .improvement-badge {
+            display: inline-block;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.php">🎓 Event Management</a>
+            <a href="index.php" class="btn btn-light btn-sm ms-auto">← Back to Home</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero-section">
+        <div class="container text-center text-white">
+            <h1 class="display-3 fw-bold mb-3">🎨 Design Transformation</h1>
+            <p class="lead">See What's Changed - Before & After Comparison</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Overall Transformation -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">🌟 Overall Transformation</h2>
+            
+            <div class="before-after">
+                <div class="before-box">
+                    <h5>❌ Before</h5>
+                    <ul class="feature-list">
+                        <li class="before-feature">❌ Basic blue navbar</li>
+                        <li class="before-feature">❌ Static gradient hero</li>
+                        <li class="before-feature">❌ Simple card styling</li>
+                        <li class="before-feature">❌ Minimal animations</li>
+                        <li class="before-feature">❌ Basic form styling</li>
+                        <li class="before-feature">❌ Simple footer</li>
+                        <li class="before-feature">❌ Limited visual feedback</li>
+                    </ul>
+                </div>
+                <div class="after-box">
+                    <h5>✅ After</h5>
+                    <ul class="feature-list">
+                        <li class="after-feature">✅ Animated gradient navbar</li>
+                        <li class="after-feature">✅ Animated gradient hero</li>
+                        <li class="after-feature">✅ Smooth card animations</li>
+                        <li class="after-feature">✅ 12+ smooth animations</li>
+                        <li class="after-feature">✅ Enhanced form styling</li>
+                        <li class="after-feature">✅ Professional footer</li>
+                        <li class="after-feature">✅ Rich visual feedback</li>
+                    </ul>
+                    <div class="improvement-badge">COMPLETELY REDESIGNED ✨</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation Bar -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">📌 Navigation Bar</h2>
+            
+            <div class="before-after">
+                <div class="before-box">
+                    <h5>Before</h5>
+                    <ul class="feature-list">
+                        <li class="before-feature">• Solid blue background</li>
+                        <li class="before-feature">• Basic links</li>
+                        <li class="before-feature">• No animations</li>
+                        <li class="before-feature">• Simple shadows</li>
+                        <li class="before-feature">• Minimal hover effects</li>
+                    </ul>
+                </div>
+                <div class="after-box">
+                    <h5>After</h5>
+                    <ul class="feature-list">
+                        <li class="after-feature">✨ Gradient background</li>
+                        <li class="after-feature">✨ Animated underline links</li>
+                        <li class="after-feature">✨ Slide down animation</li>
+                        <li class="after-feature">✨ Enhanced shadows</li>
+                        <li class="after-feature">✨ Smooth hover scale effects</li>
+                        <li class="after-feature">✨ Pulsing brand name</li>
+                    </ul>
+                    <div class="improvement-badge">FULLY ANIMATED</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">🎪 Hero Section</h2>
+            
+            <div class="before-after">
+                <div class="before-box">
+                    <h5>Before</h5>
+                    <ul class="feature-list">
+                        <li class="before-feature">• Static gradient</li>
+                        <li class="before-feature">• Simple text display</li>
+                        <li class="before-feature">• No background shapes</li>
+                        <li class="before-feature">• Basic buttons</li>
+                        <li class="before-feature">• No text animations</li>
+                    </ul>
+                </div>
+                <div class="after-box">
+                    <h5>After</h5>
+                    <ul class="feature-list">
+                        <li class="after-feature">✨ Animated shifting gradient</li>
+                        <li class="after-feature">✨ Floating geometric shapes</li>
+                        <li class="after-feature">✨ Staggered text animations</li>
+                        <li class="after-feature">✨ Bounce-in buttons</li>
+                        <li class="after-feature">✨ Text shadow effects</li>
+                        <li class="after-feature">✨ Continuous background movement</li>
+                    </ul>
+                    <div class="improvement-badge">HIGHLY ANIMATED</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Cards -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">📦 Feature Cards</h2>
+            
+            <div class="before-after">
+                <div class="before-box">
+                    <h5>Before</h5>
+                    <ul class="feature-list">
+                        <li class="before-feature">• Simple white cards</li>
+                        <li class="before-feature">• Basic shadows</li>
+                        <li class="before-feature">• Small lift on hover</li>
+                        <li class="before-feature">• No icon animation</li>
+                        <li class="before-feature">• Flat appearance</li>
+                    </ul>
+                </div>
+                <div class="after-box">
+                    <h5>After</h5>
+                    <ul class="feature-list">
+                        <li class="after-feature">✨ Gradient backgrounds</li>
+                        <li class="after-feature">✨ Enhanced shadows (15px lift)</li>
+                        <li class="after-feature">✨ Icon scale + rotation</li>
+                        <li class="after-feature">✨ Shine/gloss effect</li>
+                        <li class="after-feature">✨ Color transitions</li>
+                        <li class="after-feature">✨ Smooth staggered animations</li>
+                    </ul>
+                    <div class="improvement-badge">INTERACTIVE & ANIMATED</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Cards -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">🎫 Event Cards</h2>
+            
+            <div class="before-after">
+                <div class="before-box">
+                    <h5>Before</h5>
+                    <ul class="feature-list">
+                        <li class="before-feature">• No top border</li>
+                        <li class="before-feature">• Basic card styling</li>
+                        <li class="before-feature">• Simple hover effect</li>
+                        <li class="before-feature">• Basic shadows</li>
+                        <li class="before-feature">• No special animations</li>
+                    </ul>
+                </div>
+                <div class="after-box">
+                    <h5>After</h5>
+                    <ul class="feature-list">
+                        <li class="after-feature">✨ Animated top border</li>
+                        <li class="after-feature">✨ Smooth elevation on hover</li>
+                        <li class="after-feature">✨ Title color transitions</li>
+                        <li class="after-feature">✨ Enhanced shadows</li>
+                        <li class="after-feature">✨ Staggered animations</li>
+                        <li class="after-feature">✨ Better visual hierarchy</li>
+                    </ul>
+                    <div class="improvement-badge">MODERN DESIGN</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">🔘 Buttons & Forms</h2>
+            
+            <div class="before-after">
+                <div class="before-box">
+                    <h5>Before</h5>
+                    <ul class="feature-list">
+                        <li class="before-feature">• Solid color buttons</li>
+                        <li class="before-feature">• Basic hover color change</li>
+                        <li class="before-feature">• No ripple effect</li>
+                        <li class="before-feature">• Simple focus states</li>
+                        <li class="before-feature">• No button animations</li>
+                    </ul>
+                </div>
+                <div class="after-box">
+                    <h5>After</h5>
+                    <ul class="feature-list">
+                        <li class="after-feature">✨ Gradient buttons</li>
+                        <li class="after-feature">✨ Ripple effect on click</li>
+                        <li class="after-feature">✨ Smooth lift on hover</li>
+                        <li class="after-feature">✨ Glow effect on focus</li>
+                        <li class="after-feature">✨ Enhanced shadows</li>
+                        <li class="after-feature">✨ Smooth color transitions</li>
+                    </ul>
+                    <div class="improvement-badge">FULLY INTERACTIVE</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">📝 Forms & Inputs</h2>
+            
+            <div class="before-after">
+                <div class="before-box">
+                    <h5>Before</h5>
+                    <ul class="feature-list">
+                        <li class="before-feature">• Basic border styling</li>
+                        <li class="before-feature">• Simple focus effect</li>
+                        <li class="before-feature">• No animations</li>
+                        <li class="before-feature">• Minimal visual feedback</li>
+                        <li class="before-feature">• Flat appearance</li>
+                    </ul>
+                </div>
+                <div class="after-box">
+                    <h5>After</h5>
+                    <ul class="feature-list">
+                        <li class="after-feature">✨ 2px colored borders</li>
+                        <li class="after-feature">✨ Glow effect on focus</li>
+                        <li class="after-feature">✨ Lift animation on focus</li>
+                        <li class="after-feature">✨ Smooth transitions</li>
+                        <li class="after-feature">✨ Better visual feedback</li>
+                        <li class="after-feature">✨ Professional appearance</li>
+                    </ul>
+                    <div class="improvement-badge">ENHANCED UX</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animations Summary -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">✨ Animation Count</h2>
+            
+            <div class="row text-center">
+                <div class="col-md-6 mb-4">
+                    <div class="before-box">
+                        <h5>Before</h5>
+                        <h2 style="color: #999; margin: 20px 0;">3 Animations</h2>
+                        <p class="text-muted">• Loading spinner<br>• Basic hover effects<br>• Link underline</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="after-box">
+                        <h5>After</h5>
+                        <h2 style="color: #667eea; margin: 20px 0;">12+ Animations</h2>
+                        <p>✨ slideDownNav<br>
+                           ✨ pulse<br>
+                           ✨ gradientShift<br>
+                           ✨ float<br>
+                           ✨ slideInLeft<br>
+                           ✨ slideInRight<br>
+                           ✨ bounceIn<br>
+                           ✨ slideUp<br>
+                           ✨ glow<br>
+                           + More...</p>
+                        <div class="improvement-badge" style="margin-top: 20px;">300% MORE ANIMATIONS</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pages Enhanced -->
+        <section class="comparison-section">
+            <h2 class="comparison-title text-gradient">📄 Pages Enhanced</h2>
+            
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="demo-box">
+                        <h5>🏠 Homepage</h5>
+                        <ul class="feature-list">
+                            <li class="after-feature">✨ Animated hero</li>
+                            <li class="after-feature">✨ Floating shapes</li>
+                            <li class="after-feature">✨ Staggered animations</li>
+                            <li class="after-feature">✨ Enhanced footer</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="demo-box">
+                        <h5>🎯 Events Page</h5>
+                        <ul class="feature-list">
+                            <li class="after-feature">✨ Enhanced search</li>
+                            <li class="after-feature">✨ Animated cards</li>
+                            <li class="after-feature">✨ Better grid layout</li>
+                            <li class="after-feature">✨ Professional styling</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="demo-box">
+                        <h5>👤 Login Page</h5>
+                        <ul class="feature-list">
+                            <li class="after-feature">✨ Full redesign</li>
+                            <li class="after-feature">✨ Gradient background</li>
+                            <li class="after-feature">✨ Animated card</li>
+                            <li class="after-feature">✨ Smooth animations</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="demo-box">
+                        <h5>🔐 Admin Login</h5>
+                        <ul class="feature-list">
+                            <li class="after-feature">✨ Enhanced styling</li>
+                            <li class="after-feature">✨ Beautiful design</li>
+                            <li class="after-feature">✨ Smooth transitions</li>
+                            <li class="after-feature">✨ Professional look</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Improvements -->
+        <section class="comparison-section mb-5">
+            <h2 class="comparison-title text-gradient">🎨 Visual Improvements</h2>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="demo-box">
+                        <h5>🌈 Color Scheme</h5>
+                        <p class="mb-0">
+                            Beautiful gradient palettes applied throughout
+                            <br><br>
+                            <strong>Before:</strong> Basic blue<br>
+                            <strong>After:</strong> 8+ gradients
+                        </p>
+                        <div class="improvement-badge" style="margin-top: 15px;">+700% COLOR VARIETY</div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="demo-box">
+                        <h5>📏 Typography</h5>
+                        <p class="mb-0">
+                            Enhanced text rendering and styling
+                            <br><br>
+                            <strong>Before:</strong> Basic fonts<br>
+                            <strong>After:</strong> Professional hierarchy
+                        </p>
+                        <div class="improvement-badge" style="margin-top: 15px;">PROFESSIONAL LOOK</div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="demo-box">
+                        <h5>✨ Effects</h5>
+                        <p class="mb-0">
+                            Shadows, glows, and visual effects added
+                            <br><br>
+                            <strong>Before:</strong> Minimal effects<br>
+                            <strong>After:</strong> Rich visual depth
+                        </p>
+                        <div class="improvement-badge" style="margin-top: 15px;">MODERN DESIGN</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <h5>🎨 Complete Design Transformation</h5>
+            <p class="mb-1">&copy; 2025 Student Event Management System. All rights reserved.</p>
+            <p class="small mb-0">P.G.G.D Wickramapala(23it0549)</p>
+            <br>
+            <a href="index.php" class="btn btn-primary btn-sm">← Back to Home</a>
+            <a href="design_showcase.html" class="btn btn-outline-light btn-sm ms-2">See Live Demo →</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
